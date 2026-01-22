@@ -1,0 +1,24 @@
+Build a "Personalized Real Estate Search Portal," a full-stack, comprehensive web application for homebuyers. This platform will require user accounts and will provide a persistent, personalized home search experience. The system will integrate with a live (or mock live) real estate data API to display up-to-date listings. Its key features are a powerful search and filtering engine, the ability for users to save their searches, and an alert system that notifies users when new properties matching their criteria become available.
+
+#### System Architecture
+* **Frontend**: A responsive SPA with a heavy emphasis on a map-based search interface.
+* **Backend**: A secure RESTful or GraphQL API.
+* **Database**: A database capable of handling geospatial queries (e.g., PostgreSQL with PostGIS) to store user data and potentially cache property listings.
+
+#### Core Features
+* **User Authentication**: Secure signup/login for home buyers.
+* **Live Property Data**:
+    * The system must fetch and display property listings from a third-party API (a mock, frequently updated JSON endpoint is acceptable).
+* **Advanced Search & Filtering**:
+    * A search interface that allows users to filter by location, price range, number of bedrooms/bathrooms, property type, and square footage.
+    * A map-based search feature that allows users to draw a custom shape on the map to define their search area.
+* **Saved Searches & Alerts**:
+    * Users must be able to save their complex filter combinations and drawn map areas as a "Saved Search".
+    * The backend must have a scheduled job that periodically checks for new listings. If a new listing matches a user's saved search, the system must send them an email notification.
+* **Favorites**:
+    * Users can 'favorite' individual properties, and this list is saved to their account.
+
+#### Technical Requirements
+* The map interface must be highly performant and user-friendly.
+* The backend must be able to efficiently execute complex, multi-filter queries, including geospatial searches.
+* The email alert system must be reliable and scalable.
